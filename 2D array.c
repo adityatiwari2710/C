@@ -44,16 +44,35 @@
 //     return 0;
 // }
 
-// write a program which counts positive integers in an array
-int main(){
-    int a[10]={1,4,-10,-9,-2,9,5,-6,7,-100};
-    int i,c=0;
-    for(i=0;i<10;i++){
-        if(a[i]<0){
-            c++;
-        }
+// // write a program which counts positive integers in an array
+// int main(){
+//     int a[10]={1,4,-10,-9,-2,9,5,-6,7,-100};
+//     int i,c=0;
+//     for(i=0;i<10;i++){
+//         if(a[i]<0){
+//             c++;
+//         }
 
-    }
-    printf("%d",c);
+//     }
+//     printf("%d",c);
+//     return 0;
+// }
+
+// write a c program to reverse the array using functions
+void rev(int b[],int n){
+    for(int j = 0;j<=n/2;j++){
+        int temp = b[j];
+        b[j]=b[n-j-1];
+        b[n-j-1]=temp;
+ }
+ for(int j = 0;j<n;j++){
+     printf("%d ",b[j]);
+     
+}
+}
+
+int main(){
+    int a[5]={1,2,3,4,5};
+    rev(a,5);
     return 0;
 }
