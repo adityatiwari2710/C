@@ -17,15 +17,43 @@
 //     return 0;
 // }
 
-// Create an array of 10 numbers. Verify using pointer arithmetic that (ptr+2) points to the third element where ptr is a pointer pointing to the first element of the
-// array.
+// // Create an array of 10 numbers. Verify using pointer arithmetic that (ptr+2) points to the third element where ptr is a pointer pointing to the first element of the
+// // array.
 
+// int main(){
+//     int a[10]={1,2,3,4,5,6,7,8,9,10};
+//     int *ptr;
+//     ptr = &a[0];
+//     printf("%d\n",*ptr);
+//     ptr=ptr+2;
+//     printf("%d",*ptr);
+//     return 0;
+// }
+
+// // Write a program to create an array of 10 integers and store multiplication table of
+// // 5 in it.
+// int main(){
+//     int a[10];
+//     int i;
+//     for(i=0;i<10;i++){
+//         a[i]=5*(i+1);
+//     }
+//     for(i=0;i<10;i++){
+//         printf("%d\n",a[i]);
+//     }
+//     return 0;
+// }
+
+// write a program which counts positive integers in an array
 int main(){
-    int a[10]={1,2,3,4,5,6,7,8,9,10};
-    int *ptr;
-    ptr = &a[0];
-    printf("%d\n",*ptr);
-    ptr=ptr+2;
-    printf("%d",*ptr);
+    int a[10]={1,4,-10,-9,-2,9,5,-6,7,-100};
+    int i,c=0;
+    for(i=0;i<10;i++){
+        if(a[i]<0){
+            c++;
+        }
+
+    }
+    printf("%d",c);
     return 0;
 }
