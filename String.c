@@ -1,15 +1,33 @@
 // Implementation of strcpy()
 
 #include<stdio.h>
+// int main(){
+//     char s1[]="Hello";
+//     char s2[20];
+//     int i=0;
+//     while(s1[i]!='\0'){
+//     s2[i]=s1[i];
+//     i++;
+//     }
+//     s2[i]='\0';
+//     printf("String is %s",s2);
+//     return 0;
+// }
+
+// implementation of strcat()
 int main(){
     char s1[]="Hello";
-    char s2[20];
-    int i=0;
+    char s2[]="World";
+    int i=0,j=0;
     while(s1[i]!='\0'){
-    s2[i]=s1[i];
-    i++;
+        i++;
     }
-    s2[i]='\0';
-    printf("String is %s",s2);
+    while(s2[j]!=0){
+        s1[i]=s2[j];
+        i++;
+        j++;
+
+    }
+    printf("The String is: %s",s1);
     return 0;
 }
