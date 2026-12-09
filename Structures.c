@@ -1,0 +1,21 @@
+#include<stdio.h>
+struct st{
+    int rollno;
+    float marks;
+    char name[30];
+};
+int main(){
+    struct st s1;
+    printf("Enter the student roll no.- \n");
+    scanf("%d",& s1.rollno);
+    printf("Enter the student marks - \n");
+    scanf("%f",& s1.marks);
+    printf("Enter the student name - \n");
+    getchar();
+    fgets(s1.name,30,stdin);
+    printf("Student details are \n");
+    printf("Roll No. - %d\n",s1.rollno);
+    printf("Marks - %.2f\n",s1.marks);
+    printf("Name: %s\n",s1.name);
+return 0;
+}
