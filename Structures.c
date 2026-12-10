@@ -20,14 +20,25 @@
 // return 0;
 // }
 
-//
-struct st{
-    int rollno;
-    float marks;
-    char name[30];
+// //
+// struct st{
+//     int rollno;
+//     float marks;
+//     char name[30];
+// };
+// int main(){
+//     struct st s1 ={101,10.5,"Rahul"};
+//     printf("%d\n%f\n%s",s1.rollno,s1.marks,s1.name);
+//     return 0;
+// }
+
+// Create 2D vector using structures
+struct vector{
+      int i;
+      int j;
 };
 int main(){
-    struct st s1 ={101,10.5,"Rahul"};
-    printf("%d\n%f\n%s",s1.rollno,s1.marks,s1.name);
+    struct vector v ={4,5};
+    printf("The vector is %di + %dj ",v.i,v.j);
     return 0;
 }
