@@ -43,18 +43,39 @@
 //     return 0;
 // }
 
-typedef struct vector{
-      int i;
-      int j;
-}v;
-v sumvector(v v1, v  v2){
-    v v3 = {v1.i + v2.i ,v1.j+v2.j};
-    return v3;
-}
-int main(){
-    v v1 ={4,5};
-    v v2 ={6,5};
-    v v3 = sumvector( v1, v2);
-    printf("The vector is %di + %dj ",v3.i,v3.j);
+// // sum of 2D vector using functions in strcutures
+
+// typedef struct vector{
+//       int i;
+//       int j;
+// }v;
+// v sumvector(v v1, v  v2){
+//     v v3 = {v1.i + v2.i ,v1.j+v2.j};
+//     return v3;
+// }
+// int main(){
+//     v v1 ={4,5};
+//     v v2 ={6,5};
+//     v v3 = sumvector( v1, v2);
+//     printf("The vector is %di + %dj ",v3.i,v3.j);
+//     return 0;
+// }
+
+// Write a program to illustrate the use of arrow operator → in C.
+
+typedef struct student{
+    int rollno ;
+    float marks;
+    char name [50];
+
+} st;
+int main (){
+    st s1={15,100,"Aditya Tiwari"};
+    st *ptr;
+    ptr = &s1;
+    printf("Student Details are\n");
+    printf("%d\n%f\n%s",ptr->rollno,ptr->marks,ptr->name);
     return 0;
+
+
 }
